@@ -10,7 +10,7 @@
 
 Administrador pela **UNIFOR** com 6 anos de experiência corporativa no **Itaú Unibanco**, onde desenvolvi raciocínio analítico, foco em resultados e visão de negócios. Migrei para a TI em **2023** para unir minha experiência em gestão com habilidades técnicas em desenvolvimento de software.
 
-Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFOR** (2025–2027).**
+Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFOR** (2025–2027).
 
 🌎 **Inglês fluente** — colaboro em projetos globais e absorvo conteúdos técnicos internacionais.
 
@@ -53,7 +53,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 > [![Live Demo](https://img.shields.io/badge/-🔗_Live_Demo-00C853?style=for-the-badge)](https://financetrack-rust.vercel.app) [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/FinanceTrack)
 
 ### 🛒 [Keeg Store](https://github.com/LuizGSN/Keeg-store)
-> Loja virtual fullstack com carrinho de compras, wishlist, carrossel de produtos e navegação entre páginas.
+> Loja virtual front-end com carrinho de compras, wishlist, carrossel de produtos e navegação entre páginas.
 >
 > **Stack:** React · Styled Components · React Router · JavaScript
 >
