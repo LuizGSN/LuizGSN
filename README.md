@@ -20,7 +20,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 
 | Período | Cargo | Empresa |
 |---------|-------|---------|
-| Out 2026 – presente | Suporte Técnico | Emilio Ribas |
+|Jul 2026 – presente | Suporte Técnico | Emilio Ribas |
 | Mar 2026 – Jul 2026 | Estagiário de TI | **Rede Oto (Kora Saúde)** |
 | Out 2021 – Jun 2023 | Gerente de Empresas | **Itaú Unibanco** |
 | Jun 2017 – Out 2021 | Agente de Negócios | **Itaú Unibanco** |
