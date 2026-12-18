@@ -2,15 +2,15 @@
 
 > **Administrador de formação, Suporte Técnico por paixão.**
 
-📍 Fortaleza, CE, Brasil | 🎂 32 anos
+📍 Fortaleza, CE, Brasil
 
 ---
 
 ## 🎯 Sobre Mim
 
-Administrador pela **UNIFOR** com 6 anos de experiência corporativa no **Itaú Unibanco**, onde desenvolvi raciocínio analítico, foco em resultados e visão de negócios. Migrei para a TI em **2023** para unir minha experiência em gestão com habilidades técnicas em desenvolvimento de software.
+Administrador pela **Unifor** com 6 anos de experiência corporativa no **Itaú Unibanco**, onde desenvolvi raciocínio analítico, foco em resultados e visão de negócios. Migrei para a TI em **2023** para unir minha experiência em gestão com habilidades técnicas em desenvolvimento de software.
 
-Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas na UNIFOR** (2025–2027).
+Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas na Unifor** (2025–2027).
 
 🌎 **Inglês fluente** — colaboro em projetos globais e absorvo conteúdos técnicos internacionais.
 
@@ -30,7 +30,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 ## 🛠️ Tech Stack
 
 ### Front-end
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Styled Components](https://img.shields.io/badge/-Styled_Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Styled Components](https://img.shields.io/badge/-Styled_Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
 
 ### Back-end
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JWT](https://img.shields.io/badge/-JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
@@ -76,7 +76,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 ### 🌐 [Portfólio Pessoal](https://github.com/LuizGSN/Portfolio)
 > Portfólio pessoal desenvolvido com React 19, Vite e Styled Components. Tema claro/escuro, navegação suave e SEO otimizado.
 >
-> **Stack:** React 19 · Vite 6 · Styled Components · Framer Motion · Vercel Analytics
+> **Stack:** React 19 · Vite 6 · Styled Components · Vercel Analytics
 >
 > [![Live Demo](https://img.shields.io/badge/-🔗_Live_Demo-00C853?style=for-the-badge)](https://portfolio-luizgsn.vercel.app) [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/Portfolio)
 
@@ -101,9 +101,9 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 
 | Curso | Instituição | Período |
 |-------|-------------|---------|
-| Tecnólogo em **Análise e Desenvolvimento de Sistemas** | UNIFOR | 2025 – 2027 |
+| Tecnólogo em **Análise e Desenvolvimento de Sistemas** | Unifor | 2025 – 2027 |
 | Formação **Full Stack** (JS, React, Node.js, Python, MySQL) | Infinity School | 2023 – 2025 |
-| Bacharelado em **Administração** | UNIFOR | 2012 – 2017 |
+| Bacharelado em **Administração** | Unifor | 2012 – 2017 |
 
 ---
 
