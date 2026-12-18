@@ -45,6 +45,13 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 
 ## 🚀 Meus Projetos em Destaque
 
+### 🛠️ [JáReiniciou?](https://github.com/LuizGSN/JaReiniciou)
+> Caixa de ferramentas e diagnóstico Windows para Suporte Técnico: agente CLI em Python (diagnóstico + operações de suporte), backend Node.js/PostgreSQL e dashboard React/TypeScript.
+>
+> **Stack:** Python · Node.js · Express · PostgreSQL · React · TypeScript · Docker Compose
+>
+> [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/JaReiniciou)
+
 ### 💰 [FinanceTrack](https://github.com/LuizGSN/FinanceTrack)
 > Aplicação fullstack de controle financeiro pessoal com dashboard interativo, CRUD de transações, gráficos e análise de hábitos financeiros.
 >
@@ -72,6 +79,13 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 > **Stack:** React 19 · Vite 6 · Styled Components · Framer Motion · Vercel Analytics
 >
 > [![Live Demo](https://img.shields.io/badge/-🔗_Live_Demo-00C853?style=for-the-badge)](https://portfolio-luizgsn.vercel.app) [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/Portfolio)
+
+### 🏪 [Gestao-loja](https://github.com/LuizGSN/Gestao-loja)
+> Sistema de controle de estoque e vendas com API REST e CLI, banco MySQL, testes automatizados e deploy com Docker.
+>
+> **Stack:** Python · FastAPI · MySQL · Docker · pytest
+>
+> [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/Gestao-loja)
 
 ---
 
