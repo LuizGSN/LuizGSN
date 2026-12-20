@@ -12,7 +12,7 @@ Administrador pela **Unifor** com 6 anos de experiência corporativa no **Itaú 
 
 Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas na Unifor** (2025–2027).
 
-🌎 **Inglês fluente** — colaboro em projetos globais e absorvo conteúdos técnicos internacionais.
+🌎 **Inglês fluente (CNA)** — uso no dia a dia para documentação e conteúdo técnico internacional.
 
 ---
 
@@ -74,7 +74,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 > [![Live Demo](https://img.shields.io/badge/-🔗_Live_Demo-00C853?style=for-the-badge)](https://task-track-client.vercel.app) [![GitHub](https://img.shields.io/badge/-📂_Repositório-181717?style=for-the-badge&logo=github)](https://github.com/LuizGSN/TaskTrack)
 
 ### 🌐 [Portfólio Pessoal](https://github.com/LuizGSN/Portfolio)
-> Portfólio pessoal desenvolvido com React 19, Vite e Styled Components. Tema claro/escuro, navegação suave e SEO otimizado.
+> Portfólio pessoal em PT/EN, com identidade visual própria (Janela do Sistema) e currículo para download nos dois idiomas.
 >
 > **Stack:** React 19 · Vite 6 · Styled Components · Vercel Analytics
 >
@@ -109,7 +109,7 @@ Atualmente sou **Suporte Técnico na Emilio Ribas** e cursando **Tecnólogo em A
 
 ## 📫 Contato
 
-Vamos conversar? Estou aberto a novas oportunidades e colaborações!
+Vamos conversar? Aberto a oportunidades remotas em suporte técnico e suporte a sistemas; desenvolvimento Full Stack é o que pratico nos projetos pessoais acima.
 
 | Plataforma | Link |
 |------------|------|
