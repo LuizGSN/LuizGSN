@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Luiz Gonzaga
 
-> **Administrador de formação, Suporte Técnico por paixão.**
+> **Administrador de formação, Tecnologia por paixão.**
 
 📍 Fortaleza, CE, Brasil
 
